@@ -11,7 +11,6 @@
 </head>
 <body>
 
-  <!-- Barre de navigation -->
   <nav class="navbar">
     <div class="nav-container">
       <a href="#accueil" class="logo">Atelier d'Art-Thérapie</a>
@@ -23,7 +22,6 @@
     </div>
   </nav>
 
-  <!-- Section Hero (Accueil) -->
   <header id="accueil" class="hero">
     <div class="hero-content">
       <span class="subtitle">Accompagnement créatif & bienveillant</span>
@@ -36,7 +34,6 @@
     </div>
   </header>
 
-  <!-- Section À propos / Approche -->
   <section id="approche" class="section">
     <div class="container">
       <div class="section-header">
@@ -47,23 +44,21 @@
         <div class="info-card">
           <div class="icon">🎨</div>
           <h3>Exploration libre</h3>
-          <p>Peinture, collage, modelage ou écriture : nous utilisons différents médiums adaptés à vos envies et à votre rythme du moment.</p>
+          <p>Peinture, collage, modelage ou écriture : différents médiums adaptés à vos envies.</p>
         </div>
         <div class="info-card">
           <div class="icon">🌿</div>
           <h3>Apaisement & écoute</h3>
-          <p>Un cadre confidentiel et chaleureux pour déposer vos tensions, traverser une période de changement ou simplement prendre du temps pour vous.</p>
+          <p>Un cadre confidentiel et chaleureux pour déposer vos tensions et prendre du temps pour vous.</p>
         </div>
         <div class="info-card">
           <div class="icon">✨</div>
           <h3>Pour tous les âges</h3>
-          <p>Des accompagnements sur-mesure pour les enfants, les adolescents et les adultes, en séances individuelles ou en petits groupes.</p>
+          <p>Accompagnements sur-mesure pour enfants, adolescents et adultes.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- Section Séances & Tarifs -->
   <section id="seances" class="section bg-light">
     <div class="container">
       <div class="section-header">
@@ -73,4 +68,82 @@
       <div class="grid-3">
         <div class="service-card">
           <h3>Séance Découverte</h3>
-          <p class="price">45 € <span>/
+          <p class="price">45 € <span>/ 45 min</span></p>
+          <p>Un premier échange pour faire connaissance et expérimenter un premier outil créatif.</p>
+          <a href="#rdv" class="link-arrow">Choisir cette séance →</a>
+        </div>
+        <div class="service-card featured">
+          <span class="badge-pop">La plus demandée</span>
+          <h3>Séance Individuelle</h3>
+          <p class="price">65 € <span>/ 1h15</span></p>
+          <p>Un accompagnement personnalisé complet : échange, création et retour sur votre ressenti.</p>
+          <a href="#rdv" class="link-arrow">Choisir cette séance →</a>
+        </div>
+        <div class="service-card">
+          <h3>Atelier en Groupe</h3>
+          <p class="price">30 € <span>/ 1h30</span></p>
+          <p>Un moment de partage créatif en petit groupe (4 à 6 personnes maximum).</p>
+          <a href="#rdv" class="link-arrow">Choisir cette séance →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rdv" class="section">
+    <div class="container">
+      <div class="booking-wrapper">
+        <div class="booking-info">
+          <h2>Prendre rendez-vous</h2>
+          <p>Remplissez le formulaire pour demander un créneau. Réponse sous 24h.</p>
+          <ul class="contact-details">
+            <li><strong>📍 Cabinet :</strong> [Adresse du cabinet]</li>
+            <li><strong>📞 Téléphone :</strong> <a href="tel:0600000000">06 00 00 00 00</a></li>
+            <li><strong>✉️ Email :</strong> <a href="mailto:contact@exemple.fr">contact@exemple.fr</a></li>
+          </ul>
+        </div>
+        <form id="booking-form" class="booking-form">
+          <div class="form-group">
+            <label for="name">Nom et prénom *</label>
+            <input type="text" id="name" placeholder="Votre nom complet" required>
+          </div>
+          <div class="row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" placeholder="votre@email.fr" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Téléphone *</label>
+              <input type="tel" id="phone" placeholder="06 12 34 56 78" required>
+            </div>
+          </div>
+          <div class="row">
+            <div class="form-group">
+              <label for="service">Type de séance</label>
+              <select id="service">
+                <option value="Séance Découverte (45 min)">Séance Découverte</option>
+                <option value="Séance Individuelle (1h15)">Séance Individuelle</option>
+                <option value="Atelier en Groupe (1h30)">Atelier en Groupe</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Date souhaitée *</label>
+              <input type="date" id="date" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message (facultatif)</label>
+            <textarea id="message" rows="3" placeholder="Vos disponibilités ou questions..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Envoyer ma demande</button>
+          <p id="form-feedback" class="feedback-msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Atelier d'Art-Thérapie — Tous droits réservés.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
