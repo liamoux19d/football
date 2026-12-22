@@ -3,93 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mon Agenda Perso</title>
+  <title>Atelier d'Art-Thérapie | Accompagnement & Bien-être</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Mon Agenda Perso</h1>
-    <p>Organise tes rendez-vous, tes explications et tes images</p>
+  <!-- Barre de navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#accueil" class="logo">Atelier d'Art-Thérapie</a>
+      <ul class="nav-links">
+        <li><a href="#approche">Mon approche</a></li>
+        <li><a href="#seances">Séances & Tarifs</a></li>
+        <li><a href="#rdv" class="btn-nav">Prendre rendez-vous</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Section Hero (Accueil) -->
+  <header id="accueil" class="hero">
+    <div class="hero-content">
+      <span class="subtitle">Accompagnement créatif & bienveillant</span>
+      <h1>Exprimez ce que les mots ne peuvent pas toujours dire</h1>
+      <p>L'art-thérapie vous offre un espace sécurisant et sans jugement pour libérer vos émotions, réduire le stress et retrouver un équilibre intérieur par la création.</p>
+      <div class="hero-actions">
+        <a href="#rdv" class="btn-primary">Réserver une séance</a>
+        <a href="#approche" class="btn-secondary">Découvrir l'approche</a>
+      </div>
+    </div>
   </header>
 
-  <main class="container">
-    <!-- Formulaire d'ajout -->
-    <section class="card form-section">
-      <h2>Ajouter un rendez-vous</h2>
-      <form id="rdv-form">
-        <div class="form-group">
-          <label for="title">Titre *</label>
-          <input type="text" id="title" placeholder="Ex : Réunion projet, Cours de sport..." required>
-        </div>
-
-        <div class="row">
-          <div class="form-group">
-            <label for="date">Date *</label>
-            <input type="date" id="date" required>
-          </div>
-          <div class="form-group">
-            <label for="time">Heure *</label>
-            <input type="time" id="time" required>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="form-group">
-            <label for="category">Catégorie</label>
-            <select id="category">
-              <option value="Personnel">Personnel</option>
-              <option value="Études">Études</option>
-              <option value="Travail">Travail</option>
-              <option value="Santé">Santé</option>
-              <option value="Loisirs">Loisirs</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="location">Lieu</label>
-            <input type="text" id="location" placeholder="Ex : Bureau, Visio, Campus...">
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="description">Explications / Notes</label>
-          <textarea id="description" rows="3" placeholder="Détails, liens utiles, choses à ne pas oublier..."></textarea>
-        </div>
-
-        <div class="form-group">
-          <label for="image-file">Ajouter une image (depuis ton appareil)</label>
-          <input type="file" id="image-file" accept="image/*">
-        </div>
-
-        <div class="form-group">
-          <label for="image-url">Ou coller le lien d'une image (URL)</label>
-          <input type="url" id="image-url" placeholder="https://exemple.com/image.jpg">
-        </div>
-
-        <button type="submit" class="btn-primary">Enregistrer le rendez-vous</button>
-      </form>
-    </section>
-
-    <!-- Filtres et liste des rendez-vous -->
-    <section class="list-section">
-      <div class="toolbar">
-        <input type="text" id="search-input" placeholder="Rechercher un rendez-vous...">
-        <select id="filter-category">
-          <option value="Tous">Toutes les catégories</option>
-          <option value="Personnel">Personnel</option>
-          <option value="Études">Études</option>
-          <option value="Travail">Travail</option>
-          <option value="Santé">Santé</option>
-          <option value="Loisirs">Loisirs</option>
-        </select>
+  <!-- Section À propos / Approche -->
+  <section id="approche" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Qu'est-ce que l'art-thérapie ?</h2>
+        <p>Aucun talent artistique n'est requis. Seule compte l'expérience créative.</p>
       </div>
-
-      <div id="rdv-list" class="rdv-grid">
-        <!-- Les rendez-vous s'affichent ici -->
+      <div class="grid-3">
+        <div class="info-card">
+          <div class="icon">🎨</div>
+          <h3>Exploration libre</h3>
+          <p>Peinture, collage, modelage ou écriture : nous utilisons différents médiums adaptés à vos envies et à votre rythme du moment.</p>
+        </div>
+        <div class="info-card">
+          <div class="icon">🌿</div>
+          <h3>Apaisement & écoute</h3>
+          <p>Un cadre confidentiel et chaleureux pour déposer vos tensions, traverser une période de changement ou simplement prendre du temps pour vous.</p>
+        </div>
+        <div class="info-card">
+          <div class="icon">✨</div>
+          <h3>Pour tous les âges</h3>
+          <p>Des accompagnements sur-mesure pour les enfants, les adolescents et les adultes, en séances individuelles ou en petits groupes.</p>
+        </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <script src="script.js"></script>
-</body>
-</html>
+  <!-- Section Séances & Tarifs -->
+  <section id="seances" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Les séances proposées</h2>
+        <p>Des formats adaptés à vos besoins (en cabinet ou en visio).</p>
+      </div>
+      <div class="grid-3">
+        <div class="service-card">
+          <h3>Séance Découverte</h3>
+          <p class="price">45 € <span>/
